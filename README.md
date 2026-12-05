@@ -1,61 +1,70 @@
-<h1 align="center">Welcome! Let’s build something great 🚀</h1>
+<h1 align="center">Hi, I'm Elias Sultan 👋</h1>
+<h3 align="center">Full-Stack Developer · .NET · React · Flutter</h3>
 
-###
+<p align="center">
+  <a href="mailto:eliassultan778@gmail.com"><img src="https://img.shields.io/badge/Email-eliassultan778%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Experience-3%20Years-1F4E79?style=flat" alt="Experience">
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20Relocation-2EA44F?style=flat" alt="Open to work">
+</p>
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
+---
 
-###
+### 👨‍💻 About Me
 
-<h3 align="left">👩‍💻  About Me</h3>
+Full-Stack Developer with **3 years of professional experience** building enterprise ERP systems, cross-platform POS software, and mobile delivery apps.
 
-###
+- 🔧 I build backend services with **C# / .NET / ASP.NET Core**, web interfaces with **React & TypeScript**, and mobile & desktop apps with **Flutter**.
+- 📴 I specialize in **Offline-First architecture**: local storage with SQLite/Drift and real-time sync over SignalR, so apps keep working without internet.
+- 🏗️ I apply **Clean Architecture, CQRS, and Modular Monolith** design to keep systems maintainable and testable.
+- 🤖 I use AI tools like **Claude and Cursor** daily to analyze code, debug faster, and refactor safely.
 
-<h4 align="left">I'm a Software Engineer from Yemen 🇾🇪<br><br>🔭 I’m working as a Software Engineer, specializing in designing and developing high-performance, scalable, and maintainable web and mobile applications using Flutter (Dart) and C#, with a strong focus on Clean Architecture and code quality.<br><br>📚 I'm continuously advancing my skills in software architecture, backend development, and modern development practices to deliver robust and efficient solutions.<br><br>⚡ In my free time, I focus on researching emerging technologies, refining my technical skills, and crafting intuitive user experiences that add real value to digital products.</h4>
+---
 
-###
+### 💼 Experience
 
-<h3 align="left">🛠 Language and tools</h3>
+**Full-Stack Developer** · Tabweeb Arabic for Information Technology · *2025 – Present*
+Enterprise ERP modules (.NET + React) and a cross-platform Flutter POS app with offline-first storage and automatic sync.
 
-###
+**Flutter Developer** · Technokeys · *2024 – 2025*
+Cross-platform delivery apps for customers and drivers, integrated with REST APIs.
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="40" alt="slack logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-</div>
+---
 
-###
+### 🛠️ Tech Stack
 
-<h4 align="left">🔥 My Stats:<br><br>💼 Role: Software Engineer<br><br>🧠 Focus: Clean Architecture • Scalable Systems • Code Quality<br><br>📱 Expertise: Flutter (Dart) • C# • Web & Mobile Development<br><br>🗄 Databases: MySQL • PostgreSQL • SQL Server • Firebase<br><br>⚙ Tools: Git • GitHub • Agile & Scrum<br><br>🚀 Experience: ERP Systems • Delivery & Trip Management Apps • Data-Driven Platforms</h4>
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="Backend">
+</p>
 
-###
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,flutter,dart,figma" alt="Frontend and Mobile">
+</p>
+
+**Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,sqlite" alt="Databases">
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,androidstudio,azure" alt="Tools">
+</p>
+
+---
+
+### 🚀 Highlights
+
+| | |
+|---|---|
+| **Focus** | Clean Architecture · Offline-First Systems · Code Quality |
+| **Expertise** | .NET · React · Flutter · Web, Mobile & Desktop |
+| **Databases** | SQL Server · PostgreSQL · MySQL · SQLite · Firebase |
+| **Real-Time** | SignalR · Background Sync · Offline/Online Workflows |
+| **Projects** | ERP Systems · POS Applications · Delivery Apps · Flight Booking Platform |
+| **Process** | Git · Jira · Agile/Scrum |
+
+---
+
+<p align="center">📫 Let's connect: <a href="mailto:eliassultan778@gmail.com">eliassultan778@gmail.com</a></p>
